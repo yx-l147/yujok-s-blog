@@ -1,6 +1,38 @@
 {
 	"books": [
 		{
+			"bookId": "3300190370",
+			"title": "下流社会： 一个新社会阶层的出现",
+			"author": "[日]三浦展",
+			"cover": "https://cdn.weread.qq.com/weread/cover/43/cpplatform_n7rsnaqt1mxv6mi2qvcofw/t6_cpplatform_n7rsnaqt1mxv6mi2qvcofw1767609407.jpg",
+			"category": "社会文化-社科",
+			"finishReading": 0,
+			"readUpdateTime": 1796788722,
+			"updateTime": 1767610382,
+			"progress": 0,
+			"noteCount": 0,
+			"reviewCount": 0,
+			"bookmarkCount": 0,
+			"readTime": 0,
+			"tags": []
+		},
+		{
+			"bookId": "3300131502",
+			"title": "孤独消费论",
+			"author": "[日]三浦展",
+			"cover": "https://cdn.weread.qq.com/weread/cover/72/cpplatform_cvzmcjei2fdrwcbxiezwep/t6_cpplatform_cvzmcjei2fdrwcbxiezwep1737355611.jpg",
+			"category": "经济理财-财经",
+			"finishReading": 0,
+			"readUpdateTime": 1796788701,
+			"updateTime": 1760170029,
+			"progress": 0,
+			"noteCount": 0,
+			"reviewCount": 0,
+			"bookmarkCount": 0,
+			"readTime": 0,
+			"tags": []
+		},
+		{
 			"bookId": "3300061236",
 			"title": "为什么伟大不能被计划",
 			"author": "肯尼斯·斯坦利 乔尔·雷曼",
@@ -67,7 +99,7 @@
 			"publisher": "中信出版集团",
 			"translator": "赵灿",
 			"publicRating": 8.7,
-			"ratingCount": 45832,
+			"ratingCount": 45850,
 			"publishTime": "2022-05-01 00:00:00",
 			"isbn": "9787521741124",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=e1e32b00729fc94fe1e824d"
@@ -363,7 +395,7 @@
 			"publisher": "",
 			"translator": "钟书峰",
 			"publicRating": 9.4,
-			"ratingCount": 1573,
+			"ratingCount": 1572,
 			"publishTime": "2026-06-02 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=6d732670813abb509g016cff"
@@ -391,7 +423,7 @@
 			"cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/52/25731052/t6_25731052.jpg",
 			"category": "社会文化-社科",
 			"finishReading": 0,
-			"readUpdateTime": 1796033333,
+			"readUpdateTime": 1796780197,
 			"updateTime": 1724163779,
 			"progress": 0,
 			"noteCount": 0,
@@ -627,7 +659,7 @@
 			"publisher": "",
 			"translator": "程德",
 			"publicRating": 8.7,
-			"ratingCount": 661,
+			"ratingCount": 662,
 			"publishTime": "2025-09-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d5532920813aba58fg0163a2"
@@ -763,7 +795,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "易海舟",
 			"publicRating": 7.9,
-			"ratingCount": 10117,
+			"ratingCount": 10120,
 			"publishTime": "2018-12-01 00:00:00",
 			"isbn": "9787201142708",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=a2f32870716dd8fca2f03e8"
@@ -907,7 +939,7 @@
 			"publisher": "上海三联书店",
 			"translator": "",
 			"publicRating": 8.8,
-			"ratingCount": 6859,
+			"ratingCount": 6860,
 			"publishTime": "2023-01-30 00:00:00",
 			"isbn": "9787542677815",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=f0032f50813ab7e04g012a8d"
@@ -1091,7 +1123,7 @@
 			"publisher": "机械工业出版社",
 			"translator": "渠海霞",
 			"publicRating": 8.7,
-			"ratingCount": 172300,
+			"ratingCount": 172325,
 			"publishTime": "2017-05-01 00:00:00",
 			"isbn": "9787111495482",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=8b9329607186dc198b9bdab"
@@ -1259,7 +1291,7 @@
 			"publisher": "",
 			"translator": "",
 			"publicRating": 8.9,
-			"ratingCount": 1547,
+			"ratingCount": 1551,
 			"publishTime": "2025-06-12 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=719321d0813aba066g016eeb"
@@ -1427,7 +1459,7 @@
 			"publisher": "",
 			"translator": "",
 			"publicRating": 8.2,
-			"ratingCount": 1545,
+			"ratingCount": 1547,
 			"publishTime": "2025-06-10 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=78d326c0813aba045g0112b8"
@@ -1507,7 +1539,7 @@
 			"publisher": "中信出版集团",
 			"translator": "王一力",
 			"publicRating": 7.5,
-			"ratingCount": 6824,
+			"ratingCount": 6828,
 			"publishTime": "2019-06-01 00:00:00",
 			"isbn": "9787521704693",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=62a32c7071889fee62ad6ac"
@@ -1563,7 +1595,7 @@
 			"publisher": "",
 			"translator": "封诚诚",
 			"publicRating": 8,
-			"ratingCount": 547,
+			"ratingCount": 546,
 			"publishTime": "2024-07-22 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3ee32870813ab905cg018b90"
@@ -1603,7 +1635,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "董乐山",
 			"publicRating": 9.2,
-			"ratingCount": 7602,
+			"ratingCount": 7609,
 			"publishTime": "2009-06-01 00:00:00",
 			"isbn": "9787532747993",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=dde328c071860af6dde328f"
@@ -1871,19 +1903,19 @@
 			"cover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
 			"category": "文学-纪实文学",
 			"finishReading": 0,
-			"readUpdateTime": 1796702286,
+			"readUpdateTime": 1796782758,
 			"updateTime": 1792122111,
-			"progress": 16,
-			"noteCount": 71,
+			"progress": 25,
+			"noteCount": 112,
 			"reviewCount": 2,
-			"bookmarkCount": 22,
+			"bookmarkCount": 25,
 			"readTime": 0,
 			"tags": [],
 			"intro": "2026年诺贝尔奖得主、“光遗传学之父”、精神病学专家卡尔·戴瑟罗思重磅作品！\n在书中，他以医生的视角和专业知识，通过巧妙的叙事方式讲述他亲历的6大类精神问题，以及患者故事，通过精神科急诊病例，探索人类共通情绪。\n边缘型人格障碍、精神分裂症、痴呆症、厌食症……我们如何拨开自己心灵的迷雾？\n照亮破碎之心，聆听埋藏在心灵深处的秘密声音，解救痛苦煎熬的、迷失的人。\n每一个精神病人所经历的，曲折离奇的事情背后，映射出的其实是我们隐藏的内在经历。\n本书描述的个例精妙地拼凑出我们所处的“共病时代”——每个人都或多或少地滑向抑郁，变得或悲伤，或沉重，变得支离破碎。\n当科学与艺术结合在一起，跨越时间与地域的时代脉络被清晰呈现，最终拨开我们心灵的迷雾，以达自我疗愈。",
 			"publisher": "湖南文艺出版社",
 			"translator": "吴承瀚",
 			"publicRating": 8.4,
-			"ratingCount": 501,
+			"ratingCount": 506,
 			"publishTime": "2024-11-01 00:00:00",
 			"isbn": "9787572615269",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=84732e00813ab97a1g017c0e"
@@ -2177,6 +2209,22 @@
 			"tags": []
 		},
 		{
+			"bookId": "3300059700",
+			"title": "孤独社会（三浦展｜AI时代的孤独与情感经济）",
+			"author": "三浦展",
+			"cover": "https://cdn.weread.qq.com/weread/cover/19/cpplatform_vnyjaxqcjczjr5sde7zcxz/t6_cpplatform_vnyjaxqcjczjr5sde7zcxz1684926820.jpg",
+			"category": "社会文化-社科",
+			"finishReading": 0,
+			"readUpdateTime": 1796788649,
+			"updateTime": 1772788935,
+			"progress": 0,
+			"noteCount": 0,
+			"reviewCount": 0,
+			"bookmarkCount": 0,
+			"readTime": 0,
+			"tags": []
+		},
+		{
 			"bookId": "934903",
 			"title": "复杂（第一推动丛书·综合系列）",
 			"author": "梅拉妮·米歇尔",
@@ -2379,7 +2427,7 @@
 			"publisher": "",
 			"translator": "陈曌",
 			"publicRating": 7.7,
-			"ratingCount": 1593,
+			"ratingCount": 1598,
 			"publishTime": "2025-07-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=83b327d0813aba1a2g0147f6"
@@ -2611,7 +2659,7 @@
 			"publisher": "人民邮电出版社有限公司",
 			"translator": "王伟平",
 			"publicRating": 8.7,
-			"ratingCount": 2830,
+			"ratingCount": 2831,
 			"publishTime": "2024-01-01 00:00:00",
 			"isbn": "9787115630216",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=16832420813ab90f3g019f92"
@@ -3499,7 +3547,7 @@
 			"publisher": "中信出版集团",
 			"translator": "[美]林杰",
 			"publicRating": 7.8,
-			"ratingCount": 555,
+			"ratingCount": 556,
 			"publishTime": "2025-04-01 00:00:00",
 			"isbn": "9787521772432",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=1c0324c0813ab9d91g010aba"
@@ -3587,7 +3635,7 @@
 			"publisher": "",
 			"translator": "钟书峰",
 			"publicRating": 9.4,
-			"ratingCount": 653,
+			"ratingCount": 655,
 			"publishTime": "2024-04-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=5c832060813ab8c2dg018e58"
@@ -3643,7 +3691,7 @@
 			"publisher": "",
 			"translator": "张佩芬 王奕鑫",
 			"publicRating": 7.8,
-			"ratingCount": 2398,
+			"ratingCount": 2399,
 			"publishTime": "2025-06-19 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=2eb32580813aba09dg01940c"
@@ -3779,7 +3827,7 @@
 			"publisher": "人民文学出版社",
 			"translator": "",
 			"publicRating": 9.2,
-			"ratingCount": 82586,
+			"ratingCount": 82596,
 			"publishTime": "2011-04-01 00:00:00",
 			"isbn": "9787020083442",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=43f327705a48fc43feb9160"
@@ -3851,7 +3899,7 @@
 			"publisher": "人民文学出版社",
 			"translator": "刘林海",
 			"publicRating": 8.9,
-			"ratingCount": 2972,
+			"ratingCount": 2973,
 			"publishTime": "2018-11-01 00:00:00",
 			"isbn": "9787020145072",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=679328a0813ab8004g01640f"
@@ -3907,7 +3955,7 @@
 			"publisher": "上海社会科学院出版社有限公司",
 			"translator": "郭楠",
 			"publicRating": 7.8,
-			"ratingCount": 9775,
+			"ratingCount": 9783,
 			"publishTime": "2021-09-10 00:00:00",
 			"isbn": "9787552036107",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c9d327e0727abffcc9d74ab"
@@ -4248,7 +4296,7 @@
 			"category": "经济理财-理财",
 			"finishReading": 0,
 			"readUpdateTime": 1794641727,
-			"updateTime": 1767865336,
+			"updateTime": 1796808892,
 			"progress": 10,
 			"noteCount": 19,
 			"reviewCount": 0,
@@ -4578,8 +4626,8 @@
 			"intro": "一句“过去那么穷都能养几个”，掩盖了多少被忽略的童年和女性牺牲？本书从人口焦虑出发，直面代际观念的碰撞：长辈记得的是热闹大家庭，年轻人看到的是房贷、失业风险、教育竞争、养老压力和不平等的育儿分工。它拆解高生育年代的运行逻辑，也解释今天的年轻人为何对生育如此谨慎。我们将重新思考：一个孩子，究竟应该在怎样的条件下被迎接。",
 			"publisher": "",
 			"translator": "",
-			"publicRating": 8.1,
-			"ratingCount": 330,
+			"publicRating": 8,
+			"ratingCount": 333,
 			"publishTime": "2026-05-18 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=1ec323c0813abb8cfg010e30"
@@ -4987,7 +5035,7 @@
 			"publisher": "北京出版集团北京十月文艺出版社",
 			"translator": "",
 			"publicRating": 7.8,
-			"ratingCount": 15604,
+			"ratingCount": 15606,
 			"publishTime": "2017-04-01 00:00:00",
 			"isbn": "9787530220368",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=7ec327605dedb97ec29ed8f"
@@ -5187,7 +5235,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "黄可以",
 			"publicRating": 8.1,
-			"ratingCount": 3543,
+			"ratingCount": 3544,
 			"publishTime": "2025-07-01 00:00:00",
 			"isbn": "9787201213095",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=160321a0813aba1dfg0109cf"
@@ -5499,7 +5547,7 @@
 			"publisher": "上海文化出版社",
 			"translator": "钱春绮",
 			"publicRating": 8.8,
-			"ratingCount": 3408,
+			"ratingCount": 3411,
 			"publishTime": "2020-01-01 00:00:00",
 			"isbn": "9787553518329",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d5632b5071a6840bd56401b"
@@ -5683,7 +5731,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "姜乙",
 			"publicRating": 9,
-			"ratingCount": 79716,
+			"ratingCount": 79744,
 			"publishTime": "2017-01-01 00:00:00",
 			"isbn": "9787201112695",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3a832f705d0d1f3a8ec72ff"
@@ -5867,7 +5915,7 @@
 			"publisher": "",
 			"translator": "马晓娜",
 			"publicRating": 7.5,
-			"ratingCount": 1603,
+			"ratingCount": 1604,
 			"publishTime": "2025-01-09 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=be932230813ab9941g010d2f"
@@ -5907,7 +5955,7 @@
 			"publisher": "人民邮电出版社有限公司",
 			"translator": "林颖  盛文哲  韦炜",
 			"publicRating": 9,
-			"ratingCount": 769,
+			"ratingCount": 770,
 			"publishTime": "2025-05-01 00:00:00",
 			"isbn": "9787115657510",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=37632940813abb45bg011fbe"
@@ -6011,7 +6059,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "柳鸣九",
 			"publicRating": 8.8,
-			"ratingCount": 33018,
+			"ratingCount": 33035,
 			"publishTime": "2013-08-01 00:00:00",
 			"isbn": "9787532761760",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=7bd329e05debc57bdc79852"
@@ -6299,7 +6347,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "王永年",
 			"publicRating": 8.1,
-			"ratingCount": 6556,
+			"ratingCount": 6558,
 			"publishTime": "2015-06-01 00:00:00",
 			"isbn": "9787532762897",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c3b32c805e41e6c3b9eb04f"
@@ -6323,7 +6371,7 @@
 			"publisher": "湖南人民出版社",
 			"translator": "袁筱一",
 			"publicRating": 8.3,
-			"ratingCount": 3553,
+			"ratingCount": 3558,
 			"publishTime": "2021-02-01 00:00:00",
 			"isbn": "9787556125913",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c51324f0722dd399c51f4c8"
@@ -6507,7 +6555,7 @@
 			"publisher": "长江出版社",
 			"translator": "",
 			"publicRating": 7.8,
-			"ratingCount": 1558,
+			"ratingCount": 1559,
 			"publishTime": "2014-04-01 00:00:00",
 			"isbn": "9787549225422",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=f2532a305e3deef25dae350"
@@ -6635,7 +6683,7 @@
 			"publisher": "中信出版集团",
 			"translator": "章艳",
 			"publicRating": 7.7,
-			"ratingCount": 23516,
+			"ratingCount": 23521,
 			"publishTime": "2015-05-01 00:00:00",
 			"isbn": "9787508648286",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=aef326f05d0f19aef085d2b"
@@ -6819,7 +6867,7 @@
 			"publisher": "人民邮电出版社",
 			"translator": "",
 			"publicRating": 9.1,
-			"ratingCount": 4411,
+			"ratingCount": 4412,
 			"publishTime": "2021-06-01 00:00:00",
 			"isbn": "9787115564481",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3d4322207265c45f3d40a55"
@@ -7094,7 +7142,7 @@
 			"publisher": "",
 			"translator": "张贝",
 			"publicRating": 7.6,
-			"ratingCount": 2311,
+			"ratingCount": 2313,
 			"publishTime": "2024-12-26 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d1732010813ab983cg012120"
@@ -7326,7 +7374,7 @@
 			"publisher": "",
 			"translator": "钟书峰",
 			"publicRating": 9.1,
-			"ratingCount": 4883,
+			"ratingCount": 4882,
 			"publishTime": "2024-04-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d8832880813ab8b0eg012786"
@@ -7350,7 +7398,7 @@
 			"publisher": "译林出版社",
 			"translator": "孙仲旭",
 			"publicRating": 9,
-			"ratingCount": 17192,
+			"ratingCount": 17193,
 			"publishTime": "2013-10-01 00:00:00",
 			"isbn": "9787544741835",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=4be320905b94534becfd24b"
@@ -7406,7 +7454,7 @@
 			"publisher": "译林出版社",
 			"translator": "李贻琼",
 			"publicRating": 8.9,
-			"ratingCount": 6339,
+			"ratingCount": 6341,
 			"publishTime": "2022-08-01 00:00:00",
 			"isbn": "9787544791083",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=fde32160813ab70e3g011eee"
@@ -22020,6 +22068,334 @@
 			"chapter": "自序",
 			"text": "生命在任何条件下都有意义，即便是在最为恶劣的情形下。",
 			"createTime": "2026-04-22T22:30:16"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "这一次，我认为我可以做些什么，虽然能做的不多。当你在某时某地被召唤，意识到自己身而为人的价值，无论那价值是什么，必定有其意义。这绝不是虚空。",
+			"createTime": "2026-12-09T02:19:16"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "神经科学对躁狂症和双相情感障碍的理解和认识非常有限。躁狂症和双相情感障碍各自有不同的严重程度，但是它们共有的特征是躁狂状态。",
+			"createTime": "2026-12-09T01:39:11"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "现阶段想明确进化过程在精神疾病里所扮演的角色是不可能的。但是在思考精神病学的宏观问题时，必须同时思考人类的起源以及进化过程——毕竟生物学里的所有东西，都经历了好几个世代的冲突、妥协与考验",
+			"createTime": "2026-12-09T01:38:34"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "彼时它的祖先活在光明的世界里，脸上那一对洞的价值何等重要：它们在光明世界里传递重要信息，可是当今身处黑暗世界，这一对洞却成为弱点。同样，想要理解我们身为人所具有的如此深奥而复杂的感觉，以及我们自身的弱点，从当代角度是找不到任何解释的；或许从过去出发，研究人类如何演化成我们今日的形态，不失为一个寻求解释的好方法。但是必须注意：首先，我们缺少数据，而且我们的想象非常主观，我们思考的角度有限，又常带有偏见。这些都会令完整与破碎之间的界限发生变化、模糊化，甚至会因为我们靠近它而消失不见。",
+			"createTime": "2026-12-09T01:38:18"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "受益人（单基因带原者）和受害人（双基因突变者）是不同个体。精神疾病也是同样的情况吗？是否只有近亲才能获益？又或者，精神疾病在某个时间点上能直接带来某种好处和优势？",
+			"createTime": "2026-12-09T01:35:44"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "精神疾病为什么会存在，现今依旧没有一个确切的答案。但是神经科学已经发展到了转折点。人类有史以来第一次可以从生物学的角度去阐述这些疾病的科学本质是什么。我们研究了包括镰刀细胞在内的所有使人类健康或生病的因素。在研究精神疾病的发病率问题时，我们也应该将演化因素纳入考量范围，正如多布然斯基在1973年写下的名言：除非从演化视角来阐述，否则生物学的一切都说不通。",
+			"createTime": "2026-12-09T01:30:25"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "单基因带原者却不会生病，反而能享受到更强的抵抗力带来的优势。这样的基因突变应该只是临时补丁，做了简易修补，基因本身还在痛苦而漫长的自然淘汰长流里角逐竞争着。",
+			"createTime": "2026-12-09T01:30:00"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "例如马来西亚的amok——在经过一段高强度的沉思静默之后，发生的被害想法以及疯狂行为，还有西非以及海地地区的bouffée délirante——突发的激烈行为，以及兴奋、妄想状态。这两个状态，包括躁狂症在内，在全世界都广泛存在。它们各自代表的，可能只是某一个更加复杂、具有多面向的复合体中的某一个层面而已。这个复合体包含各种可能的行为以及被改变的状态，不同文化会用不同角度去切割、诠释各自想要描绘的状态。",
+			"createTime": "2026-12-09T01:28:38"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "在易感人群里，躁狂症往往不是被威胁诱发出来的，而且常常没有任何意义；它是一个无法预测的疾病，同时可能伴随精神分裂症状、思维崩溃、自杀性抑郁，甚至死亡。",
+			"createTime": "2026-12-09T01:28:03"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "奥氮平可以调节多巴胺和血清素，阻断躁狂症。一周之内，他就开始——用我们的话说——恢复正常。",
+			"createTime": "2026-12-09T01:27:17"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "现代社会的内在制度和规矩已经限制了躁狂的发展，如同孵化中的主宰者被困在自己破了个口子却已经逐渐硬化的茧里，它的翅膀被卡在其中，它奋力想要挣脱，翅膀因此被撕裂。",
+			"createTime": "2026-12-09T01:18:17"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "躁狂症，至少在症状与威胁对得上的那些病例里（比如亚历山大的情况），人们的愤怒是持久的（不止两分钟），而且和整个社群相关。",
+			"createTime": "2026-12-09T01:17:50"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "2",
+			"text": "躁狂症的代价是巨大的，而他的大脑也自动将阈值设得很高，唯有群体面临重大威胁，入侵者从天而降时，他的大脑才会有所反应",
+			"createTime": "2026-12-09T01:17:02"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "1",
+			"text": "而我们此时正要“治疗”亚历山大，把他在我们眼中的疾病、他神圣的灵魂给烧死、驱离。我就像个土包子精神科医生，手里拿着中世纪的工具，一切准备就绪，正站在他面前。",
+			"createTime": "2026-12-09T01:13:27"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "1",
+			"text": "她说服所有人，一起来到法国王子身边，她坚信自己是至关重要的，靠着宗教力量能为战斗注入神圣的灵魂——她拿的是旗帜，不是刀剑，竟然在箭雨中活下来，踏着自己的血，一路走向加冕。",
+			"createTime": "2026-12-09T01:12:46"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "1",
+			"text": "在他封闭而高压的逻辑系统里，一切都非常清楚，但也有随时会爆炸的危险。他向我描述他脑海里不停涌现的画面：小女孩和父亲在飞机上，父亲温柔又坚定地捧着女儿的小脸，让小女孩的眼睛只看着她父亲，直到一切结束。我在他面前反而显得犹豫不决。",
+			"createTime": "2026-12-09T01:11:11"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "1",
+			"text": "他的固定模式非常单纯，让人印象深刻。亚历山大的第一次崩溃是一次相对纯粹而彻底的精神分离，没有精神错乱或者其他药物引起的乱七八糟的状况。他脱位了，像只迷途羔羊。",
+			"createTime": "2026-12-09T01:10:52"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "1",
+			"text": "除了言语，他整个人也变了，他感觉重返青春，他的欲望变得强烈，性欲也亢奋起来。他已经返老还童，成为一个全新的人，准备好要拥抱这个世界，他的生活变得多彩多姿又充满魅力。",
+			"createTime": "2026-12-09T01:09:45"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "1",
+			"text": "他的大脑已经神不知鬼不觉地开始重塑。新的神经突触开始形成，老的神经联结被修剪去，它们背后的机理至今仍然不明。但大脑里的老代码被新代码覆盖，电生理节奏规律发生变化。过去一周他的生理系统悄悄学会了一种新方言，并且向外延展，最终显露、表达出来。",
+			"createTime": "2026-12-09T00:51:21"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "1",
+			"text": "躁狂症和精神分裂症患者在经历第一次崩溃之后，往往就此与现实脱节，因此情况相当危险。",
+			"createTime": "2026-12-09T00:49:45"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "第二章 躁狂症",
+			"text": "脑海里的画面是会扎根长大的。此处的画面，是一个年轻的父亲和他的两岁女儿，坐在波音767飞机上，慢慢飞向港口，逐渐靠近那座燃烧中的钢铁大厦。就在那一刻，他终于意识到，曾经认为不可能的事发生了，他的脉搏加快，但是小女孩在混乱中平静依旧，因为她的父亲告诉她外头没有怪兽。他将女儿的小脸庞转向自己，她是这片无限冰冷中微弱而温暖的光。一段安静无声的交流，然后升华。",
+			"createTime": "2026-12-09T00:48:53"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "已经没有任何希望可以质疑，未来已经不存在，所以也不值得去思考，或者惧怕。那时没有眼泪，月光下没有答案——只剩一条发咸的海水消退后留下的干枯河床。",
+			"createTime": "2026-12-09T00:47:06"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "因为情感原因而流泪可能也属于这类特征，这样就能解释这个特征为何在动物界里会显得如此独特。",
+			"createTime": "2026-12-09T00:45:55"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "马泰奥没有自杀倾向，但是还是可以被诊断为患有重度抑郁症。我那天晚上就将这张诊断标签贴在了他身上。虽然这个过程看似过度简化，但是他极度绝望的表现，对未来的毫无期盼，都符合抑郁症的诊断标准。马泰奥对未来不抱一丝希望，他只能回看过去。",
+			"createTime": "2026-12-09T00:45:05"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "背后有某个东西，必须传递在那场面对虚空的冷酷终战里，奋起而战的人们……在冰霜的岁月里去寻找小太阳”。希望，在此处以“复杂的生命对抗无法逃离的严寒”这样一种形式被诠释，这种希望触动了艾斯利，也触动了科学家和艺术家。它十分接近那种会让我们感动落泪的事物的核心。",
+			"createTime": "2026-12-09T00:45:04"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "背叛打破了我们原先对未来的希望，改变了我们对世界的认识，毁坏了我们规划未来的蓝图（一种希望），我们必须重画。在我们哭泣的时候，即使我们内心感觉是负面的，但还是抱有希望——建立在新条件上的希望，至少也是希望。然后在我们意识到我们脆弱的未来，意识到我们的世界正在发生改变的那一刻，我们真实地、不自主地，发送出一个信号给我们的同类，我们的社群，我们的家人，还有我们自己，",
+			"createTime": "2026-12-09T00:45:03"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "一个演化上的意外，直到现在都还在人类中慢慢地显现（或是消失）。每一个演化路上的创新都是从意外开始；也许由情绪变化引起的哭泣行为，起初就是神经轴突搭错线造成的。",
+			"createTime": "2026-12-09T00:44:52"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "在我看来，哭泣发生的那一刻，其实是悲伤的眼泪和更神秘的快乐的眼泪发生了奇妙混合。当我们同时感受到希望与脆弱时，我们才会流泪。我最终没有把这样的想法写在病历上——我没有写马泰奥没有哭，是因为他已经完全丧失了希望。",
+			"createTime": "2026-12-09T00:44:52"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "希望会消耗我们的注意力和感情，当希望不复存在的时候，省下挣扎的力气，连哭泣都省去，或许才是最好的应对方式。",
+			"createTime": "2026-12-09T00:44:51"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "当第一个拥有这个突变基因的人类开始哭泣，甚至啜泣的时候，他对周遭的人——朋友、家人或者竞争对手，一群从没见过人哭的人——会产生什么影响？一直以来，通过眼神沟通交流十分重要，眼睛是人类注意力的焦点。眼睛拥有大量信息，又是察言观色的主要对象，流泪作为一个演化上的创新，偶然间从一开始就拥有非常高的信息传递价值。但最早的时候，可能没有人能理解眼泪的意义，也没有人做出任何情感上的反馈。大家只会注意到这样一个独特信号的存在。眼泪的意义和价值，无论是在生存方面，还是在繁衍后代方面，需要经过好几个世代才能完整体现出来。",
+			"createTime": "2026-12-09T00:44:50"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "大脑里那些长途跋涉的神经轴突的走行都会发生改变。那些从大脑情感相关区域出发的神经纤维，它们的走向若是发生细微变化，一个具有与众不同的情感表达方式的新型人类，就会降生在这世界上。",
+			"createTime": "2026-12-09T00:44:49"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "他缺乏眼泪，他对未来是盲目的。但是我知道，至少我以为我知道，经过一段时间，他还能以某种形式去爱。希望尚未死去，虽然他还无法看见。因此，流泪的是我，不是马泰奥。",
+			"createTime": "2026-12-09T00:44:48"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "身处高度复杂的社会环境，传递虚假情感其实是有好处的。将真实又无法控制的情感显露在外，这不是个优势，反而更像是个缺陷。从个体角度去分析，这更像是个会被淘汰，而不是被保留的特质。有趣的是，无论哭泣背后包含的信息是什么，目的是传递给别人还是自己，因为它绝大多数时候是一个非自控行为，它也注定是一个非常真实的行为。",
+			"createTime": "2026-12-09T00:44:48"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "当面前的困难无法克服的时候，就应该选择止损撤退。",
+			"createTime": "2026-12-09T00:44:47"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "博物学家洛伦·艾斯利认为一个符号“一旦被定义，就无法再满足人类对符号的需求”。艾斯利收集他从自然界观察到的现象，将这些现象视作符号，并记录下他心中被这些现象激起的想法。譬如一只反季节的蜘蛛撑过了严冬，在一个人工热源（一盏灯）的帮助下织起了网。艾斯利被这个现象打动，虽然他几乎笃定“这只蜘蛛无法对抗冬天那足以蔑视一切的力量，她对温暖的那盏灯的渴求，最终只会徒增绝望……",
+			"createTime": "2026-12-09T00:44:46"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "物质生活上的些许改善，轻微到不会对我们对自身和周围环境的认识产生任何实质影响，比如只是因为某个原因，多赚了一点钱，而且这多赚的钱也符合社会预期，这并不会让大多数人就因此高兴得哭了出来",
+			"createTime": "2026-12-09T00:44:46"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "在精神科，只要情况允许，就算是在最繁忙的值班时间，在拥挤的空间（比如那晚的八号房间）里，我们总会想办法挤出点时间来做心理治疗。这几乎像是本能反应，很难有任何人、事、物可以阻止我们去做这件事，就像要阻止外科医生为病人开刀治病一样困难。我们每个人都活在自己为自己搭建的那艘船上。",
+			"createTime": "2026-12-09T00:44:45"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "控制退缩行为的神经环路在进化过程中由来已久——即使是冷血鱼类，在碰到威胁时，也懂得要闪躲，而不是正面迎战",
+			"createTime": "2026-12-09T00:44:44"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "中缝核的神经活动与主动应对行为（主动面对威胁）相关。中缝核也是大脑内一个叫作血清素的神经化学介质的主要来源。",
+			"createTime": "2026-12-09T00:44:43"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "但是当我们真正因为快乐而流泪——在婚礼上突然感受到人与人之间的联结产生的温暖与希望，或者是不经意间看到一个年轻孩子表现出的同理心——我们会突然对社会、对人类充满希望，并一起对抗冷漠。我们会在婚礼上或者在一个孩子出生时，内心发出真挚的祝福，即便我们深知生命和爱的脆弱：我希望我在这里看到的快乐永远不会消失；我希望这个世界有足够的宽容，能让这份快乐一直维持下去；我希望我现在的感觉可以持续存在——但是我很清楚它们很有可能不会如愿。",
+			"createTime": "2026-12-09T00:44:42"
+		},
+		{
+			"bookId": "3300125777",
+			"bookTitle": "照亮破碎之心（2026年诺贝尔生理学或医学奖得主）",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/26/cpplatform_1xathmdx6myhmiw4eydifr/t6_cpplatform_1xathmdx6myhmiw4eydifr1791861237.jpg",
+			"chapter": "3",
+			"text": "演化过程中，只要路径做出稍稍改变，就有了全新的功能。",
+			"createTime": "2026-12-09T00:44:42"
 		},
 		{
 			"bookId": "3300125777",
@@ -57495,18 +57871,18 @@
 		}
 	],
 	"stats": {
-		"totalReadTime": 854219,
-		"readDays": 380,
+		"totalReadTime": 856017,
+		"readDays": 381,
 		"readBooks": 177,
 		"finishedBooks": 29,
-		"noteCount": 9461,
+		"noteCount": 9505,
 		"preferTimeWord": "偏好白天阅读",
 		"preferCategoryWord": "偏好阅读文学",
 		"preferCategory": [
 			{
 				"title": "文学",
 				"count": 59,
-				"time": 261819
+				"time": 263590
 			},
 			{
 				"title": "心理",
@@ -58791,11 +59167,15 @@
 			{
 				"date": "2026-12-07",
 				"seconds": 1455
+			},
+			{
+				"date": "2026-12-08",
+				"seconds": 1798
 			}
 		]
 	},
 	"profile": {
-		"totalBooks": 467,
+		"totalBooks": 470,
 		"secretCount": 32,
 		"favBook": {
 			"title": "西西弗神话",
@@ -58803,6 +59183,6 @@
 			"cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/721/36557721/s_36557721.jpg"
 		}
 	},
-	"generatedAt": "2026-12-08T20:29:48.910Z",
+	"generatedAt": "2026-12-09T23:29:57.942Z",
 	"isMock": false
 }
